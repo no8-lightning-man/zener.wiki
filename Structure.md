@@ -5,7 +5,7 @@ systems in their own game.
 
 It is really important to mention that **components in Entity Component System is different from those in most well-known Engine in the world such as Unity, Unreal.** These engines do not implement ECS in their framework.
 
-![ZenerStructure](images/zener-structure.svg "Zener Structure")
+![ZenerStructure](images/zener-structure.png "Zener Structure")
 
 the main architecture of the Zener Engine is showed on this graph.
 

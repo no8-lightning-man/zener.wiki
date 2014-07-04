@@ -1,11 +1,11 @@
 # Index
 
 
-* [Home](Home.md)
-* [Structure](Structure.md)
-* [Graphics](Graphics.md)
-* [GUI](GUI.md)
-* [Input](Input.md)
-* [Animation](Animation.md)
-* [Audio](Audio.md)
+* [Home](Home)
+* [Structure](Structure)
+* [Graphics](Graphics)
+* [GUI](GUI)
+* [Input](Input)
+* [Animation](Animation)
+* [Audio](Audio)
 
