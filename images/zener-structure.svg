@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="800px"
+	 height="480px" viewBox="0 0 800 480" enable-background="new 0 0 800 480" xml:space="preserve">
+<g id="Group">
+	<linearGradient id="BasicComponent_8_" gradientUnits="userSpaceOnUse" x1="395" y1="180" x2="395" y2="100">
+		<stop  offset="0" style="stop-color:#15FF79"/>
+		<stop  offset="1" style="stop-color:#7FFF9F"/>
+	</linearGradient>
+	<rect id="BasicComponent" x="170" y="100" fill="url(#BasicComponent_8_)" width="450" height="80"/>
+	<linearGradient id="BasicComponent_9_" gradientUnits="userSpaceOnUse" x1="709.5" y1="180" x2="709.5" y2="100">
+		<stop  offset="0" style="stop-color:#15FF79"/>
+		<stop  offset="1" style="stop-color:#7FFF9F"/>
+	</linearGradient>
+	
+		<rect id="BasicComponent_1_" x="630" y="100" fill="url(#BasicComponent_9_)" stroke="#C1272D" stroke-width="2" stroke-miterlimit="10" width="159" height="80"/>
+	<linearGradient id="BasicSystem_2_" gradientUnits="userSpaceOnUse" x1="340" y1="90" x2="340" y2="10">
+		<stop  offset="0" style="stop-color:#FFE77F"/>
+		<stop  offset="1" style="stop-color:#F9FFBF"/>
+	</linearGradient>
+	<rect id="BasicSystem" x="170" y="10" fill="url(#BasicSystem_2_)" width="340" height="80"/>
+	<linearGradient id="BasicSystem_3_" gradientUnits="userSpaceOnUse" x1="655" y1="90" x2="655" y2="10">
+		<stop  offset="0" style="stop-color:#FFE77F"/>
+		<stop  offset="1" style="stop-color:#F9FFBF"/>
+	</linearGradient>
+	
+		<rect id="BasicSystem_1_" x="520" y="10" fill="url(#BasicSystem_3_)" stroke="#C1272D" stroke-width="2" stroke-miterlimit="10" width="270" height="80"/>
+	<text transform="matrix(1 0 0 1 526.3193 25.0728)" font-family="'Calibri'" font-size="12">Game Specific System</text>
+	<text transform="matrix(1 0 0 1 635.8242 112.8428)" font-family="'Calibri'" font-size="12">Game Specific Component</text>
+	<text transform="matrix(1 0 0 1 180.5 25.0728)" font-family="'Calibri'" font-size="12">Engine System</text>
+	<text transform="matrix(1 0 0 1 177.6831 115.897)" font-family="'Calibri'" font-size="12">Engine Components</text>
+	<text transform="matrix(1 0 0 1 494.2598 21.9312)" font-family="'Calibri'" font-size="12">etc</text>
+	<text transform="matrix(1 0 0 1 589.0527 112.8428)" font-family="'Calibri'" font-size="12">etc</text>
+	<linearGradient id="BasicComponent_10_" gradientUnits="userSpaceOnUse" x1="230" y1="360" x2="230" y2="190.0005">
+		<stop  offset="0" style="stop-color:#31B3FF"/>
+		<stop  offset="1" style="stop-color:#A9E1FF"/>
+	</linearGradient>
+	<rect id="BasicComponent_2_" x="170" y="190" fill="url(#BasicComponent_10_)" width="120" height="170"/>
+	<linearGradient id="BasicComponent_11_" gradientUnits="userSpaceOnUse" x1="360" y1="360" x2="360" y2="190.0005">
+		<stop  offset="0" style="stop-color:#31B3FF"/>
+		<stop  offset="1" style="stop-color:#A9E1FF"/>
+	</linearGradient>
+	
+		<rect id="BasicComponent_4_" x="300" y="190" fill="url(#BasicComponent_11_)" stroke="#C1272D" stroke-width="2" stroke-miterlimit="10" width="120" height="170"/>
+	<linearGradient id="BasicComponent_12_" gradientUnits="userSpaceOnUse" x1="600" y1="360" x2="600" y2="190.0005">
+		<stop  offset="0" style="stop-color:#31B3FF"/>
+		<stop  offset="1" style="stop-color:#A9E1FF"/>
+	</linearGradient>
+	
+		<rect id="BasicComponent_3_" x="540" y="190" fill="url(#BasicComponent_12_)" stroke="#C1272D" stroke-width="2" stroke-miterlimit="10" width="120" height="170"/>
+	<text transform="matrix(1 0 0 1 177.6831 202.8354)" font-family="'Calibri'" font-size="12">Engine Resource Type</text>
+	<text transform="matrix(1 0 0 1 268.5 360)" font-family="'Calibri'" font-size="12">etc</text>
+	<text transform="matrix(1 0 0 1 302.5 202.835)" font-family="'Calibri'" font-size="12">Game Specific Database</text>
+	<text transform="matrix(1 0 0 1 544.5156 202.835)" font-family="'Calibri'" font-size="12">Global Context Data</text>
+	<linearGradient id="BasicComponent_13_" gradientUnits="userSpaceOnUse" x1="285.0005" y1="470" x2="285.0005" y2="370">
+		<stop  offset="0" style="stop-color:#FF9C6D"/>
+		<stop  offset="1" style="stop-color:#FFB883"/>
+	</linearGradient>
+	<rect id="BasicComponent_5_" x="170" y="370" fill="url(#BasicComponent_13_)" width="230" height="100"/>
+	<linearGradient id="BasicComponent_14_" gradientUnits="userSpaceOnUse" x1="710" y1="470" x2="710" y2="370">
+		<stop  offset="0" style="stop-color:#FF9C6D"/>
+		<stop  offset="1" style="stop-color:#FFB883"/>
+	</linearGradient>
+	<rect id="BasicComponent_7_" x="650" y="370" fill="url(#BasicComponent_14_)" width="120" height="100"/>
+	<linearGradient id="BasicComponent_15_" gradientUnits="userSpaceOnUse" x1="525" y1="470" x2="525" y2="370">
+		<stop  offset="0" style="stop-color:#FF9C6D"/>
+		<stop  offset="1" style="stop-color:#FFB883"/>
+	</linearGradient>
+	
+		<rect id="BasicComponent_6_" x="410" y="370" fill="url(#BasicComponent_15_)" stroke="#C1272D" stroke-width="2" stroke-miterlimit="10" width="230" height="100"/>
+	<text transform="matrix(1 0 0 1 177.6831 382.8359)" font-family="'Calibri'" font-size="12">Engine Basic Geometry</text>
+	<text transform="matrix(1 0 0 1 416.6836 382.8359)" font-family="'Calibri'" font-size="12">Game Specific Geometry</text>
+	<text transform="matrix(1 0 0 1 655 382.8359)" font-family="'Calibri'" font-size="12">Engine Material</text>
+	<text transform="matrix(1 0 0 1 376.5 382.8359)" font-family="'Calibri'" font-size="12">etc</text>
+	<text transform="matrix(1 0 0 1 620 382.8359)" font-family="'Calibri'" font-size="12">etc</text>
+	<text transform="matrix(1 0 0 1 660 400.5)" font-family="'Calibri'" font-size="12">etc</text>
+	<text transform="matrix(1 0 0 1 776.5 400.5)" font-family="'Calibri'" font-size="12">etc</text>
+</g>
+<g id="Block">
+	<g id="blue_68_">
+		<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="229.5" y1="50.5" x2="229.5" y2="30.5">
+			<stop  offset="0" style="stop-color:#FBB03B"/>
+			<stop  offset="1" style="stop-color:#FCEE21"/>
+		</linearGradient>
+		<rect x="179.5" y="30.5" fill="url(#SVGID_1_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 199.1646 45.2007)" font-family="'ArialMT'" font-size="10">AttachSystem</text>
+	</g>
+	<g id="blue_67_">
+		<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="229.5" y1="80.5" x2="229.5" y2="60.5">
+			<stop  offset="0" style="stop-color:#FBB03B"/>
+			<stop  offset="1" style="stop-color:#FCEE21"/>
+		</linearGradient>
+		<rect x="179.5" y="60.5" fill="url(#SVGID_2_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 200.5586 75.2007)" font-family="'ArialMT'" font-size="10">ScriptSystem</text>
+	</g>
+	<g id="blue_66_">
+		<linearGradient id="SVGID_3_" gradientUnits="userSpaceOnUse" x1="339.5" y1="80.5" x2="339.5" y2="60.5">
+			<stop  offset="0" style="stop-color:#FBB03B"/>
+			<stop  offset="1" style="stop-color:#FCEE21"/>
+		</linearGradient>
+		<rect x="289.5" y="60.5" fill="url(#SVGID_3_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 310.8296 75.2007)" font-family="'ArialMT'" font-size="10">IntentSystem</text>
+	</g>
+	<g id="blue_65_">
+		<linearGradient id="SVGID_4_" gradientUnits="userSpaceOnUse" x1="449.5" y1="80.5" x2="449.5" y2="60.5">
+			<stop  offset="0" style="stop-color:#FBB03B"/>
+			<stop  offset="1" style="stop-color:#FCEE21"/>
+		</linearGradient>
+		<rect x="399.5" y="60.5" fill="url(#SVGID_4_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 406.1035 75.2007)" font-family="'ArialMT'" font-size="10">ViewRenderSystem</text>
+	</g>
+	<g id="blue_64_">
+		<linearGradient id="SVGID_5_" gradientUnits="userSpaceOnUse" x1="339.5" y1="50.5" x2="339.5" y2="30.5">
+			<stop  offset="0" style="stop-color:#FBB03B"/>
+			<stop  offset="1" style="stop-color:#FCEE21"/>
+		</linearGradient>
+		<rect x="289.5" y="30.5" fill="url(#SVGID_5_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 304.4502 45.2007)" font-family="'ArialMT'" font-size="10">NiftyGUISystem</text>
+	</g>
+	<g id="blue_63_">
+		<linearGradient id="SVGID_6_" gradientUnits="userSpaceOnUse" x1="449.5" y1="50.5" x2="449.5" y2="30.5">
+			<stop  offset="0" style="stop-color:#FBB03B"/>
+			<stop  offset="1" style="stop-color:#FCEE21"/>
+		</linearGradient>
+		<rect x="399.5" y="30.5" fill="url(#SVGID_6_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 411.1055 45.2007)" font-family="'ArialMT'" font-size="10">AnimationSystem</text>
+	</g>
+	<text transform="matrix(1 0 0 1 745.3047 21.9307)" font-family="'Calibri'" font-size="12">etc</text>
+	<text transform="matrix(1 0 0 1 751.75 132.5508)" font-family="'Calibri'" font-size="12">etc</text>
+	<g id="blue_62_">
+		<linearGradient id="SVGID_7_" gradientUnits="userSpaceOnUse" x1="579.5" y1="50.5" x2="579.5" y2="30.5">
+			<stop  offset="0" style="stop-color:#FBB03B"/>
+			<stop  offset="1" style="stop-color:#FCEE21"/>
+		</linearGradient>
+		<rect x="529.5" y="30.5" fill="url(#SVGID_7_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 554.1133 45.2007)" font-family="'ArialMT'" font-size="10">MapSystem</text>
+	</g>
+	<g id="blue_61_">
+		<linearGradient id="SVGID_8_" gradientUnits="userSpaceOnUse" x1="579.5" y1="80.5" x2="579.5" y2="60.5">
+			<stop  offset="0" style="stop-color:#FBB03B"/>
+			<stop  offset="1" style="stop-color:#FCEE21"/>
+		</linearGradient>
+		<rect x="529.5" y="60.5" fill="url(#SVGID_8_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 538.5488 75.2007)" font-family="'ArialMT'" font-size="10">GameStateSystem</text>
+	</g>
+	<g id="blue_60_">
+		<linearGradient id="SVGID_9_" gradientUnits="userSpaceOnUse" x1="229.5" y1="142.5" x2="229.5" y2="122.5">
+			<stop  offset="0" style="stop-color:#009245"/>
+			<stop  offset="1" style="stop-color:#39B54A"/>
+		</linearGradient>
+		<rect x="179.5" y="122.5" fill="url(#SVGID_9_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 182.209 137.2007)" font-family="'ArialMT'" font-size="10">GeometryComponent</text>
+	</g>
+	<g id="blue_59_">
+		<linearGradient id="SVGID_10_" gradientUnits="userSpaceOnUse" x1="229.5" y1="172.5" x2="229.5" y2="152.5">
+			<stop  offset="0" style="stop-color:#009245"/>
+			<stop  offset="1" style="stop-color:#39B54A"/>
+		</linearGradient>
+		<rect x="179.5" y="152.5" fill="url(#SVGID_10_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 181.3789 167.2007)" font-family="'ArialMT'" font-size="10">TransformComponent</text>
+	</g>
+	<g id="blue_58_">
+		<linearGradient id="SVGID_11_" gradientUnits="userSpaceOnUse" x1="339.5" y1="142.5" x2="339.5" y2="122.5">
+			<stop  offset="0" style="stop-color:#009245"/>
+			<stop  offset="1" style="stop-color:#39B54A"/>
+		</linearGradient>
+		<rect x="289.5" y="122.5" fill="url(#SVGID_11_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 296.3765 137.2007)" font-family="'ArialMT'" font-size="10">MaterialComponent</text>
+	</g>
+	<g id="blue_57_">
+		<linearGradient id="SVGID_12_" gradientUnits="userSpaceOnUse" x1="339.5" y1="172.5" x2="339.5" y2="152.5">
+			<stop  offset="0" style="stop-color:#009245"/>
+			<stop  offset="1" style="stop-color:#39B54A"/>
+		</linearGradient>
+		<rect x="289.5" y="152.5" fill="url(#SVGID_12_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 303.3223 167.2007)" font-family="'ArialMT'" font-size="10">ViewComponent</text>
+	</g>
+	<g id="blue_56_">
+		<linearGradient id="SVGID_13_" gradientUnits="userSpaceOnUse" x1="449.5" y1="142.5" x2="449.5" y2="122.5">
+			<stop  offset="0" style="stop-color:#009245"/>
+			<stop  offset="1" style="stop-color:#39B54A"/>
+		</linearGradient>
+		<rect x="399.5" y="122.5" fill="url(#SVGID_13_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 404.7012 137.2007)" font-family="'ArialMT'" font-size="10">SkeletonComponent</text>
+	</g>
+	<g id="blue_55_">
+		<linearGradient id="SVGID_14_" gradientUnits="userSpaceOnUse" x1="449.5" y1="172.5" x2="449.5" y2="152.5">
+			<stop  offset="0" style="stop-color:#009245"/>
+			<stop  offset="1" style="stop-color:#39B54A"/>
+		</linearGradient>
+		<rect x="399.5" y="152.5" fill="url(#SVGID_14_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 411.6504 167.2007)" font-family="'ArialMT'" font-size="10">IntentComponent</text>
+	</g>
+	<g id="blue_54_">
+		<linearGradient id="SVGID_15_" gradientUnits="userSpaceOnUse" x1="559.5" y1="142.5" x2="559.5" y2="122.5">
+			<stop  offset="0" style="stop-color:#009245"/>
+			<stop  offset="1" style="stop-color:#39B54A"/>
+		</linearGradient>
+		<rect x="509.5" y="122.5" fill="url(#SVGID_15_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 511.9258 137.2007)" font-family="'ArialMT'" font-size="10">AnimationComponent</text>
+	</g>
+	<g id="blue_53_">
+		<linearGradient id="SVGID_16_" gradientUnits="userSpaceOnUse" x1="559.5" y1="172.5" x2="559.5" y2="152.5">
+			<stop  offset="0" style="stop-color:#009245"/>
+			<stop  offset="1" style="stop-color:#39B54A"/>
+		</linearGradient>
+		<rect x="509.5" y="152.5" fill="url(#SVGID_16_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 521.3789 167.2007)" font-family="'ArialMT'" font-size="10">ScriptComponent</text>
+	</g>
+	<g id="blue_52_">
+		<linearGradient id="SVGID_17_" gradientUnits="userSpaceOnUse" x1="689.5" y1="142.5" x2="689.5" y2="122.5">
+			<stop  offset="0" style="stop-color:#009245"/>
+			<stop  offset="1" style="stop-color:#39B54A"/>
+		</linearGradient>
+		<rect x="639.5" y="122.5" fill="url(#SVGID_17_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 649.707 137.2007)" font-family="'ArialMT'" font-size="10">HealthComponent</text>
+	</g>
+	<g id="blue_51_">
+		<linearGradient id="SVGID_18_" gradientUnits="userSpaceOnUse" x1="689.5" y1="172.5" x2="689.5" y2="152.5">
+			<stop  offset="0" style="stop-color:#009245"/>
+			<stop  offset="1" style="stop-color:#39B54A"/>
+		</linearGradient>
+		<rect x="639.5" y="152.5" fill="url(#SVGID_18_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 639.9824 167.2007)" font-family="'ArialMT'" font-size="10">MapObjectComponent</text>
+	</g>
+	<g id="blue_50_">
+		<linearGradient id="SVGID_19_" gradientUnits="userSpaceOnUse" x1="229.5" y1="230.5" x2="229.5" y2="210.5">
+			<stop  offset="0" style="stop-color:#0071BC"/>
+			<stop  offset="1" style="stop-color:#29ABE2"/>
+		</linearGradient>
+		<rect x="179.5" y="210.5" fill="url(#SVGID_19_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 213.0586 225.2007)" font-family="'ArialMT'" font-size="10">Texture</text>
+	</g>
+	<g id="blue_49_">
+		<linearGradient id="SVGID_20_" gradientUnits="userSpaceOnUse" x1="229.5" y1="260.5" x2="229.5" y2="240.5005">
+			<stop  offset="0" style="stop-color:#0071BC"/>
+			<stop  offset="1" style="stop-color:#29ABE2"/>
+		</linearGradient>
+		<rect x="179.5" y="240.5" fill="url(#SVGID_20_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 216.3911 255.2012)" font-family="'ArialMT'" font-size="10">Model</text>
+	</g>
+	<g id="blue_48_">
+		<linearGradient id="SVGID_21_" gradientUnits="userSpaceOnUse" x1="229.5" y1="290.5" x2="229.5" y2="270.5">
+			<stop  offset="0" style="stop-color:#0071BC"/>
+			<stop  offset="1" style="stop-color:#29ABE2"/>
+		</linearGradient>
+		<rect x="179.5" y="270.5" fill="url(#SVGID_21_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 217.2212 285.2012)" font-family="'ArialMT'" font-size="10">Audio</text>
+	</g>
+	<g id="blue_47_">
+		<linearGradient id="SVGID_22_" gradientUnits="userSpaceOnUse" x1="359.5" y1="230.5" x2="359.5" y2="210.5">
+			<stop  offset="0" style="stop-color:#0071BC"/>
+			<stop  offset="1" style="stop-color:#29ABE2"/>
+		</linearGradient>
+		<rect x="309.5" y="210.5" fill="url(#SVGID_22_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 319.9824 225.2007)" font-family="'ArialMT'" font-size="10">WeaponDatabase</text>
+	</g>
+	<g id="blue_46_">
+		<linearGradient id="SVGID_23_" gradientUnits="userSpaceOnUse" x1="359.5" y1="260.5" x2="359.5" y2="240.5005">
+			<stop  offset="0" style="stop-color:#0071BC"/>
+			<stop  offset="1" style="stop-color:#29ABE2"/>
+		</linearGradient>
+		<rect x="309.5" y="240.5" fill="url(#SVGID_23_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 316.6523 255.2012)" font-family="'ArialMT'" font-size="10">CharacterDatabase</text>
+	</g>
+	<g id="blue_45_">
+		<linearGradient id="SVGID_24_" gradientUnits="userSpaceOnUse" x1="359.5" y1="290.5" x2="359.5" y2="270.5">
+			<stop  offset="0" style="stop-color:#0071BC"/>
+			<stop  offset="1" style="stop-color:#29ABE2"/>
+		</linearGradient>
+		<rect x="309.5" y="270.5" fill="url(#SVGID_24_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 328.8789 285.2012)" font-family="'ArialMT'" font-size="10">MapDatabase</text>
+	</g>
+	<g id="blue_44_">
+		<linearGradient id="SVGID_25_" gradientUnits="userSpaceOnUse" x1="229.5" y1="320.5" x2="229.5" y2="300.5">
+			<stop  offset="0" style="stop-color:#0071BC"/>
+			<stop  offset="1" style="stop-color:#29ABE2"/>
+		</linearGradient>
+		<rect x="179.5" y="300.5" fill="url(#SVGID_25_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 213.8862 315.2012)" font-family="'ArialMT'" font-size="10">Shader</text>
+	</g>
+	<g id="blue_43_">
+		<linearGradient id="SVGID_26_" gradientUnits="userSpaceOnUse" x1="229.5" y1="350.5" x2="229.5" y2="330.5">
+			<stop  offset="0" style="stop-color:#0071BC"/>
+			<stop  offset="1" style="stop-color:#29ABE2"/>
+		</linearGradient>
+		<rect x="179.5" y="330.5" fill="url(#SVGID_26_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 199.4404 345.2012)" font-family="'ArialMT'" font-size="10">Gui Resource</text>
+	</g>
+	<g id="blue_42_">
+		<linearGradient id="SVGID_27_" gradientUnits="userSpaceOnUse" x1="480.5" y1="290.5" x2="480.5" y2="270.5">
+			<stop  offset="0" style="stop-color:#0071BC"/>
+			<stop  offset="1" style="stop-color:#29ABE2"/>
+		</linearGradient>
+		<rect x="430.5" y="270.5" fill="url(#SVGID_27_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 439.877 285.2012)" font-family="'ArialMT'" font-size="10">ResourceManager</text>
+	</g>
+	<g id="blue_41_">
+		<linearGradient id="SVGID_28_" gradientUnits="userSpaceOnUse" x1="229.5" y1="410.5" x2="229.5" y2="390.5">
+			<stop  offset="0" style="stop-color:#F15A24"/>
+			<stop  offset="1" style="stop-color:#F7931E"/>
+		</linearGradient>
+		<rect x="179.5" y="390.5" fill="url(#SVGID_28_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 208.5586 404.7012)" font-family="'ArialMT'" font-size="10">Geometry</text>
+	</g>
+	<g id="blue_40_">
+		<linearGradient id="SVGID_29_" gradientUnits="userSpaceOnUse" x1="229.5" y1="440.5" x2="229.5" y2="420.5">
+			<stop  offset="0" style="stop-color:#F15A24"/>
+			<stop  offset="1" style="stop-color:#F7931E"/>
+		</linearGradient>
+		<rect x="179.5" y="420.5" fill="url(#SVGID_29_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 185.7656 434.7012)" font-family="'ArialMT'" font-size="10">InstancingGeometry</text>
+	</g>
+	<g id="blue_39_">
+		<linearGradient id="SVGID_30_" gradientUnits="userSpaceOnUse" x1="339.5" y1="410.5" x2="339.5" y2="390.5">
+			<stop  offset="0" style="stop-color:#F15A24"/>
+			<stop  offset="1" style="stop-color:#F7931E"/>
+		</linearGradient>
+		<rect x="289.5" y="390.5" fill="url(#SVGID_30_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 304.9404 404.7012)" font-family="'ArialMT'" font-size="10">ModelGeometry</text>
+	</g>
+	<g id="blue_28_">
+		<linearGradient id="SVGID_31_" gradientUnits="userSpaceOnUse" x1="339.5" y1="440.5" x2="339.5" y2="420.5">
+			<stop  offset="0" style="stop-color:#F15A24"/>
+			<stop  offset="1" style="stop-color:#F7931E"/>
+		</linearGradient>
+		<rect x="289.5" y="420.5" fill="url(#SVGID_31_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 299.1079 434.7012)" font-family="'ArialMT'" font-size="10">Particle..Geometry</text>
+	</g>
+	<g id="blue_27_">
+		<linearGradient id="SVGID_32_" gradientUnits="userSpaceOnUse" x1="469.5" y1="410.5" x2="469.5" y2="390.5">
+			<stop  offset="0" style="stop-color:#F15A24"/>
+			<stop  offset="1" style="stop-color:#F7931E"/>
+		</linearGradient>
+		<rect x="419.5" y="390.5" fill="url(#SVGID_32_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 438.832 404.7012)" font-family="'ArialMT'" font-size="10">MapGeometry</text>
+	</g>
+	<g id="blue_26_">
+		<linearGradient id="SVGID_33_" gradientUnits="userSpaceOnUse" x1="579.5" y1="410.5" x2="579.5" y2="390.5">
+			<stop  offset="0" style="stop-color:#F15A24"/>
+			<stop  offset="1" style="stop-color:#F7931E"/>
+		</linearGradient>
+		<rect x="529.5" y="390.5" fill="url(#SVGID_33_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 547.1621 404.7012)" font-family="'ArialMT'" font-size="10">PlantGeometry</text>
+	</g>
+	<g id="blue_7_">
+		<linearGradient id="SVGID_34_" gradientUnits="userSpaceOnUse" x1="469.5" y1="440.5" x2="469.5" y2="420.5">
+			<stop  offset="0" style="stop-color:#F15A24"/>
+			<stop  offset="1" style="stop-color:#F7931E"/>
+		</linearGradient>
+		<rect x="419.5" y="420.5" fill="url(#SVGID_34_)" stroke="#000000" stroke-miterlimit="10" width="100" height="20"/>
+		<text transform="matrix(1 0 0 1 439.9434 434.7012)" font-family="'ArialMT'" font-size="10">FogGeometry</text>
+	</g>
+	<line stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="231" y1="411" x2="231" y2="421"/>
+</g>
+<g id="Hierarchy">
+	<rect x="70" y="10" fill="#DDDDDD" width="90" height="460"/>
+	<text transform="matrix(1 0 0 1 81 50)"><tspan x="0" y="0" font-family="'Calibri'" font-size="14">Entity</tspan><tspan x="0" y="16.8" font-family="'Calibri'" font-size="14">System</tspan></text>
+	<text transform="matrix(1 0 0 1 81 128.5)"><tspan x="0" y="0" font-family="'Calibri'" font-size="14">Entity </tspan><tspan x="0" y="16.8" font-family="'Calibri'" font-size="14">Component</tspan></text>
+	<text transform="matrix(1 0 0 1 81 255.2012)"><tspan x="0" y="0" font-family="'Calibri'" font-size="14">Resource</tspan><tspan x="0" y="16.8" font-family="'Calibri'" font-size="14">and</tspan><tspan x="0" y="33.6" font-family="'Calibri'" font-size="14">Data</tspan></text>
+	<text transform="matrix(1 0 0 1 81 400.5)"><tspan x="0" y="0" font-family="'Calibri'" font-size="14">Low Level</tspan><tspan x="0" y="16.8" font-family="'Calibri'" font-size="14">Graphic</tspan><tspan x="0" y="33.6" font-family="'Calibri'" font-size="14">Audio</tspan><tspan x="0" y="50.4" font-family="'Calibri'" font-size="14">Input ...</tspan></text>
+	<text transform="matrix(1 0 0 1 37 40.5)" writing-mode="tb"><tspan x="0" y="0" font-family="'Calibri'" font-size="18" glyph-orientation-vertical="0">Zener</tspan><tspan x="0" y="90" font-family="'Calibri'" font-size="18" glyph-orientation-vertical="1">     </tspan><tspan x="0" y="110.347" font-family="'Calibri'" font-size="18" glyph-orientation-vertical="0">Engine</tspan><tspan x="0" y="218.347" font-family="'Calibri'" font-size="18" glyph-orientation-vertical="1">    </tspan><tspan x="0" y="234.624" font-family="'Calibri'" font-size="18" glyph-orientation-vertical="0">Hierarchy</tspan></text>
+</g>
+</svg>
