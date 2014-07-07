@@ -1,4 +1,4 @@
-# Overall Structure
+# Zener Engine Overall Structure
 
 The main structure of Zener Game Engine is totally based on [Entity System Framework](http://entity-systems.wikidot.com/) which means the entites in their game is highly customized. Users can create entities by combining different components. Also Zener game engine allows users to define new systems and implement the provied
 systems in their own game.
