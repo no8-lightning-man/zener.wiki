@@ -5,7 +5,7 @@ Zener Game Engine is a high-performance cross-platform cutting-edge java 3D game
 ## Index
 
 * [Home](Home)
-* [Introduction](Structure)
+* [Introduction](Introduction)
 * [Install](Install)
 * [Overall Structure](Structure)
   * [Graphics](Graphics)
