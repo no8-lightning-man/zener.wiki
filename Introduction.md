@@ -19,11 +19,13 @@ Different games have various demands. A flexible and scalable game engine can pr
   * Hardware Particle System
 * Key Frame Animation Framework
   * Hardware Skeleton Animation
+  * UV Transform Animation (Water, VFX)
 * Hierarchy Transform System
 * Intent and Event System
-* Basic Input
-* Basic Audio
-* GUI integration
+* Input
+* Audio
+  * OpenAL Audio System
+* Nifty GUI integration
 * Data and Resource Management System
   * Serialization (Game Saving and Communication)
   * OBJ IQE Model Loading
@@ -42,22 +44,26 @@ Different games have various demands. A flexible and scalable game engine can pr
 ### Supported Audio Format
 * ogg
 * wav
+* flac
+* mod
 
 ### Expected Feature
 
 * Graphics
+  * Camera Space Culling
   * Deferred Rendering
   * Post Processing
   * BillBoard Rendering
   * Level Of Detail
   * Depth Of Field
+* Physics Engine
+* More Collision
 * Resource
   * ZBM Format(Zener Binary Model)
   * IQM Loading
   * Uniform Buffer
 * Animation
-  * Key Frame Bone Animation
+  * Skeleton Animation Blending
 * Networking
   * Complete Serialization
-* Override Entity System
-* Better Audio
+  * Networking Server and Client
