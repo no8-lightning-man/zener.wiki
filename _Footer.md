@@ -1,0 +1,1 @@
+Creative Common ![CC-BY-NC-SA](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc-sa.eu.svg)
