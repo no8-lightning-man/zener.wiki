@@ -13,7 +13,7 @@ In Zener Game Engine, the basic graphics related components are following compon
 
 The class structure graph is like this.
 
-![ZenerRendering](images/zener-rendering.svg "Zener Rendering")
+![ZenerRendering](images/zener-rendering.png "Zener Rendering")
 
 ### TransformComponent
 
