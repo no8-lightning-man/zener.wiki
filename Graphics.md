@@ -11,6 +11,10 @@ In Zener Game Engine, the basic graphics related components are following compon
 * LightComponent
 * RenderEffectComponent
 
+The class structure graph is like this.
+
+![ZenerRendering](images/zener-rendering.svg "Zener Rendering")
+
 ### TransformComponent
 
 A `TransformComponent` specifies the transform of a entity. It stores a parent entity, a attachable bone of the parent entity, a local Transform and a world Transform. If the parent entity is not null, the original entity will be attached to the parent entity. If the attachable bone is also not null, the original entity will be attached to the bone of the parent entity.
