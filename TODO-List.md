@@ -3,6 +3,7 @@
 ## First Order
 * Unit Testing
 * Code Optimization
+* Fix Normal Mapping bugs
 * Camera Space Culling
 * Billboard Rendering
 * Tree Structure Transform System
