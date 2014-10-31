@@ -1,0 +1,24 @@
+# Zener Engine TODO List
+
+## First Order
+* Code Optimization
+* Camera Space Culling
+* Billboard Rendering
+* Tree Structure Transform System
+* 3D Video Playback
+* WaveInputStream
+* Tiled Map Rendering Optimization (Block Rendering to reduce the number of VBO and VAO)
+
+## Second Order
+* Networking Server and Client
+* Skeleton Animation Blending
+* Light Space Culling
+* Depth Of Field
+* ZBM Format(Zener Binary Model)
+
+## Third Order
+* Deferred Rendering
+* Post Processing
+* Level Of Detail
+* Physics Engine Integration
+* More Collision
