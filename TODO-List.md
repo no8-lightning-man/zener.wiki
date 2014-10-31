@@ -1,6 +1,7 @@
 # Zener Engine TODO List
 
 ## First Order
+* Unit Testing
 * Code Optimization
 * Camera Space Culling
 * Billboard Rendering
