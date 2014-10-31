@@ -2,9 +2,11 @@
 
 Zener Game Engine is a high-performance cross-platform cutting-edge java 3D game engine based on Entity Component System.
 
+## News
+* [TODO List](TODO-List)
+
 ## Index
 
-* [Home](Home)
 * [Introduction](Introduction)
 * [Features and TODOs](Features-and-TODOs)
 * [Install](Install)
