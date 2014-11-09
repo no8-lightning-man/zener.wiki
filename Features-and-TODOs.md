@@ -13,7 +13,7 @@
 * Key Frame Animation Framework
   * Hardware Skeleton Animation
   * UV Transform Animation (Water, VFX)
-* Hierarchy Transform System
+* Tree Scene Graph System
 * Intent and Event System
 * Input
 * Audio
@@ -57,8 +57,8 @@ mp4
   * Depth Of Field
 * Physics Engine
   * More Collision
-* Hierarchy Transform System
-  * Tree Structure
+* General
+  * Beizer Curve Function
 * Audio
   * WaveInputStream
   * 3D Audio
