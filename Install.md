@@ -2,15 +2,13 @@
 
 ## Build on your own
 
-Download source code from github, then add include it and external library needed in your project (both `src` folder and `resource` folder).
+Download source code from github, then import maven project to **Eclipse** or **Intellij Idea**. These software will resolve the dependencies for Zener Engine.
 
-## Build Dependence
+Or you can use maven command lines in the source code directory:
 
-  - antlr 4.2.2
-  - nifty 1.4
-  - lwjgl 2.9.1
-  - eventbus 1.4
-  - **Modified Artemis ECS Included** 
+    maven install
+
+Then maven will install Zener Engine in your local repository.
 
 ## Modelling
 
