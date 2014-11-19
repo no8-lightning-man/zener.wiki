@@ -19,7 +19,7 @@ The class structure graph is like this.
 
 A `TransformComponent` specifies the transform of a entity. It stores a parent entity, a attachable bone of the parent entity, a local Transform and a world Transform. If the parent entity is not null, the original entity will be attached to the parent entity. If the attachable bone is also not null, the original entity will be attached to the bone of the parent entity.
 
-In many other engines, there is a children property of entity which stores the reference of child entities. But here in every entity, we just keep the reference of a parent.
+In many other engines, there is a children property of entity which stores the reference of child entities. But here every entity just keeps the reference of its parent.`TreeAttachSystem` build a tree structure scene graph based on the `TransformComponent` of every entity, so the users can access children of an entity in the system.
 
 A `Transform` contains the position, rotation and scale data.
 
@@ -52,6 +52,6 @@ final-pixel-color = (((original-pixel-color * multipleColor(layer1)) + addColor(
 
 In Zener Game Engine, the basic graphics-related system are following systems:
 
-* AttachSystem
+* TreeAttachSystem
 * GLRenderSystem
 * ViewRenderSystem
