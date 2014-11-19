@@ -1,7 +1,8 @@
 # Zener Engine TODO List
 
 ## First Order
-* Unit Testing
+* More Javadoc
+* ~~Unit Testing~~
 * Code Optimization
 * Fix Normal Mapping bugs
 * Camera Space Culling
@@ -14,7 +15,8 @@
 
 ## Second Order
 * ~~Networking Server and Client~~
-* Add Curve Function
+* ~~Add Curve Function~~
+* B-spline Animation (save space)
 * Skeleton Animation Blending
 * Light Space Culling
 * Depth Of Field
