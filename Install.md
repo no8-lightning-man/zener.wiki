@@ -10,7 +10,7 @@ Or you can use maven command lines in the source code directory:
 
 Then maven will install Zener Engine in your local repository.
 
-But the demo still miss library. You need to download corresponding LWJGL(light weight Java Game Library) binary libs on web and add the running argument of the demo `-Dlibrary="path to lwjgl"`.
+But the demo still miss library. You need to download corresponding LWJGL(light weight Java Game Library) binary libs on web and add the running argument of the demo `-Djava.library.path="path to lwjgl"`.
 
 Then it should works. Also your video card needs to support OpenGL 3.3 and Above.
 
